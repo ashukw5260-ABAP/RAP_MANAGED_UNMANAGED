@@ -1,0 +1,15 @@
+@EndUserText.label: 'ccess control for ZI_RAP_Travel_3327'
+@MappingRole: true
+define role ZI_RAP_TRAVEL_3327 {
+    grant
+        select
+            on
+                ZI_RAP_TRAVEL_3327
+                    where
+//                        ( TravelStatus )                       
+//                      = aspect pfcg_auth ( ZOSTAT3327, ZOSTAT3327,  actvt = '03') 
+//                        and
+//                        CurrencyCode = 'EUR';
+                        true;
+                        
+}
